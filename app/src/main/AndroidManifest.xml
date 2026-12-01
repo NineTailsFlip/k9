@@ -23,6 +23,9 @@
 		android:theme="@style/TTheme"
 		android:supportsRtl="true">
 
+		<!-- K9: the phone's Settings updates it from this repository's GitHub releases. -->
+		<meta-data android:name="nine.update.repo" android:value="NineTailsFlip/k9" />
+
 		<service android:name="io.github.sspanak.tt9.ime.TraditionalT9" android:permission="android.permission.BIND_INPUT_METHOD"
 			android:exported="true">
 			<intent-filter>

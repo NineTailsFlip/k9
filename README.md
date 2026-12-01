@@ -26,7 +26,8 @@ Ours:
   added words, the manual and privacy policy, logs, and a "try typing" page.
 - **Layouts for the system:** `LanguagesProvider` lets the phone's own Setup and Settings list
   K9's layouts and choose which are on — any number of them.
-- **Updates from GitHub Releases**, and the look chosen in the phone's first-time setup.
+- **The look chosen in the phone's first-time setup.** Updates come through the phone's
+  Settings → Updates, which updates every Nine app from its GitHub Releases.
 
 ## Installation
 

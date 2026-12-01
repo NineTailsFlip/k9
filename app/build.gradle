@@ -295,7 +295,7 @@ android {
 }
 
 dependencies {
-	// nine-core: the Nine suite's UI (:core) and updates from GitHub Releases (:update).
+	// nine-core: the Nine suite's UI (:core) and the look chosen in the phone's setup (:update).
 	implementation project(':core')
 	implementation project(':update')
 	testImplementation 'junit:junit:4.13.2'

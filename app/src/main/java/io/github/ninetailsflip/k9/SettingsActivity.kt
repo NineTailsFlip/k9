@@ -33,14 +33,13 @@ import io.github.sspanak.tt9.preferences.screens.keypad.DropDownOneKeyEmoji
 import io.github.sspanak.tt9.preferences.screens.modeAbc.DropDownAbcAutoAcceptTime
 import io.github.sspanak.tt9.preferences.screens.modePredictive.DropDownZeroKeyCharacter
 import io.github.sspanak.tt9.preferences.settings.SettingsUI
-import io.github.ninetailsflip.update.updatesSection
 import life.furrer.nine.core.NineSurface
 import life.furrer.nine.core.settings.NineSettingsActivity
 import life.furrer.nine.core.settings.SectionScope
 import life.furrer.nine.core.settings.SettingsScreen
 
 /** K9's Settings, built like every Nine app's: its own sections first, then Theme, Backup and
- *  About from nine-core, and Updates.
+ *  About from nine-core. Updates come through the phone's Settings → Updates.
  *
  *  The typing engine is Traditional T9's and reads its settings from the default
  *  SharedPreferences under its own keys, so these rows read and write exactly those keys - the
@@ -132,7 +131,6 @@ class SettingsActivity : NineSettingsActivity() {
             action("Manual") { startActivity(TextPageActivity.intentFor(this@SettingsActivity, TextPageActivity.Page.MANUAL)) }
             action("Privacy policy") { startActivity(TextPageActivity.intentFor(this@SettingsActivity, TextPageActivity.Page.PRIVACY)) }
         }
-        updatesSection(screen, this, ::refresh)
     }
 
     private fun SectionScope.flag(label: String, key: String, default: Boolean) = toggle(

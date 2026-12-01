@@ -116,9 +116,9 @@ class TextPageActivity : NineActivity() {
 
         /** K9's own addition to Traditional T9's policy below it. */
         const val K9_PRIVACY =
-            "K9 is NineTailsFlip's edition of Traditional T9. On top of what follows, it checks " +
-                "github.com/NineTailsFlip/k9 once a day for a newer release while update checks " +
-                "are on (Settings → Updates), and downloads one only when you choose to install it. " +
+            "K9 is NineTailsFlip's edition of Traditional T9. It doesn't check for updates " +
+                "itself: the phone's Settings looks for a newer release on " +
+                "github.com/NineTailsFlip/k9 (Settings → Updates). " +
                 "Nothing about you or what you type is sent."
 
         fun intentFor(context: Context, page: Page): Intent =

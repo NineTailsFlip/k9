@@ -42,7 +42,7 @@ class SettingsActivityTest {
         assertEquals(
             listOf(
                 "KEYBOARD", "KEYS", "PREDICTIVE MODE (T9)", "ABC MODE", "TYPING", "MIND READING", "COMPATIBILITY",
-                "ON-SCREEN KEYPAD", "DIAGNOSTICS", "HELP", "UPDATES", "THEME", "BACKUP", "ABOUT",
+                "ON-SCREEN KEYPAD", "DIAGNOSTICS", "HELP", "THEME", "BACKUP", "ABOUT",
             ),
             headers,
         )

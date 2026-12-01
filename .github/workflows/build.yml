@@ -4,7 +4,7 @@
 #
 # - On every push and pull request: unit tests and a debug APK as a workflow artifact.
 # - On a tag v<versionName> (the next one is v<tags + 1>.0): a release signed with the
-#   organization's release key, with update.json for K9's updater (nine-core/update).
+#   organization's release key, with update.json, which the phone's Settings updates K9 from.
 name: Build
 
 on:

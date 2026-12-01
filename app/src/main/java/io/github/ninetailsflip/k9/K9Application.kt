@@ -1,20 +1,21 @@
 package io.github.ninetailsflip.k9
 
 import android.app.Application
-import io.github.ninetailsflip.update.Updates
+import io.github.ninetailsflip.update.SetupChoices
 import life.furrer.nine.core.KeyHelp
 import life.furrer.nine.core.Nine
 import life.furrer.nine.core.NineApp
 import life.furrer.nine.core.NineSurface
 
 /** K9 joins the Nine suite the same way L9, C9 and the rest do: one [NineApp] descriptor for
- *  Settings, the manual and backups, and updates from its GitHub releases. The typing engine
- *  underneath is Traditional T9's, unchanged. */
+ *  Settings, the manual and backups, and the look chosen in the phone's first-time setup. The
+ *  phone's Settings updates it from its GitHub releases (`nine.update.repo` in the manifest). The
+ *  typing engine underneath is Traditional T9's, unchanged. */
 class K9Application : Application() {
     override fun onCreate() {
         super.onCreate()
         Nine.init(k9App)
-        Updates.init(this, "NineTailsFlip/k9")
+        SetupChoices.adopt(this)
     }
 }
 
